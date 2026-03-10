@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="ExModLoader/ExModLoader.vcxproj" Id="1ea2bdc7-845f-44a6-890e-ff3d92c11d63" />
+  <Project Path="winmm/winmm.vcxproj" Id="6326a03b-24e0-48a7-b397-6eec059c0fd6" />
+</Solution>
